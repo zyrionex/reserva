@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>reserva de mesas en el restaurante</h1>
+
+        <h2>mesas disponibles</h2>
+        <div id="availableTables" class="table-list"></div>
+
+        <h2>mesas ocupadas</h2>
+        <div id="occupiedTables" class="table-list"></div>
+
+        <h2>para realizar reservas</h2>
+        <label for="customer">Nombre del Cliente:</label>
+        <input type="text" id="customer" placeholder="nombre del cliente" required>
+        <label for="tableNumber">Número de Mesa:</label>
+        <input type="number" id="tableNumber" placeholder="numero de mesas" min="1">
+        <label for="reservationDatetime">Fecha y Hora (opcional para ahora):</label>
+        <input type="datetime-local" id="reservationDatetime">
+        <button id="reserveButton">reservar mesa</button>
+
+        <h2>emitir recorte de reservas</h2>
+        <button id="reportButton">Generar reporte</button>
+        <button id="clearReportButton">Borrar Reporte</button>
+        <div id="reportOutput" class="report-container"></div>
+    </div>
+    
+</body>
+<script src="main.js"></script>
+</html>
